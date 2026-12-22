@@ -1,0 +1,69 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+  color: #222;
+  background: #faf8f5;
+  line-height: 1.7;
+}
+a { color: #b34a2e; text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+.container {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+.site-header {
+  background: #fff;
+  border-bottom: 1px solid #eee;
+  padding: 36px 0 28px;
+  margin-bottom: 36px;
+}
+.site-header h1 {
+  margin: 0 0 8px;
+  font-size: 2rem;
+}
+.site-header h1 a { color: #222; }
+.subtitle {
+  margin: 0;
+  color: #666;
+  font-size: 0.98rem;
+}
+.grid {
+  display: grid;
+  gap: 20px;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  margin-bottom: 48px;
+}
+.card {
+  display: block;
+  background: #fff;
+  border: 1px solid #e8e2da;
+  border-radius: 10px;
+  padding: 22px;
+  color: #222;
+  transition: box-shadow 0.2s, transform 0.2s;
+}
+.card:hover {
+  text-decoration: none;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+  transform: translateY(-2px);
+}
+.card h2 {
+  margin: 0 0 8px;
+  font-size: 1.2rem;
+  color: #b34a2e;
+}
+.card p {
+  margin: 0;
+  color: #555;
+  font-size: 0.95rem;
+}
+.site-footer {
+  border-top: 1px solid #eee;
+  padding: 24px 0;
+  color: #888;
+  font-size: 0.9rem;
+  text-align: center;
+}
