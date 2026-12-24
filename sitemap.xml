@@ -1,9 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://guide.chinabiteatlas.com/</loc></url>
-  <url><loc>https://guide.chinabiteatlas.com/city/chengdu/</loc></url>
-  <url><loc>https://guide.chinabiteatlas.com/cuisine/sichuan/</loc></url>
-  <url><loc>https://guide.chinabiteatlas.com/glossary/wok-hei/</loc></url>
-  <url><loc>https://guide.chinabiteatlas.com/howto/hotpot-order/</loc></url>
-  <url><loc>https://guide.chinabiteatlas.com/howto/night-market-order/</loc></url>
+  <url><loc>https://guide.chinabiteatlas.com/</loc>
+    <lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://guide.chinabiteatlas.com/city/chengdu/</loc>
+    <lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://guide.chinabiteatlas.com/cuisine/sichuan/</loc>
+    <lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://guide.chinabiteatlas.com/glossary/wok-hei/</loc>
+    <lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://guide.chinabiteatlas.com/howto/hotpot-order/</loc>
+    <lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://guide.chinabiteatlas.com/howto/night-market-order/</loc>
+    <lastmod>2026-12-24</lastmod></url>
 </urlset>
